@@ -15,6 +15,5 @@ A simple Snake game built in python using pygame. The game is a personal learnin
 Install pygame with: 
 pip install pygame
 
-Run game with: 
-python pygame_game.py
+And run the main file
 
