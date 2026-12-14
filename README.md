@@ -1,5 +1,5 @@
 # Pygame snake.
-A simple Snake game built in python using pygame.
+A simple Snake game built in python using pygame. The game is a personal learning and portfolio project.
 
 ## Features:
 - Grid-based movement on a 600x600 window
